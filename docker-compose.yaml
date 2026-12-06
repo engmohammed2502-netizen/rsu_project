@@ -34,7 +34,7 @@ services:
     image: localtonet/localtonet
     container_name: localtonet_tunnel
     restart: always
-    # الأمر الرسمي الصارم بدون أي إضافات تسبب خطأ التوكن
+    # Strict official command with no extra flags (extra flags caused a token error)
     command: ["--authtoken", "idwAJl5sPeoEHuaOX0zfcjgZWyL8U37vB"]
 
 
