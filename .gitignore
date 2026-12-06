@@ -1,0 +1,19 @@
+# Secrets and environment files
+.env
+*.pem
+*.key
+
+# Database and media backups
+*.dump
+*.sql
+*.tar.gz
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Django
+staticfiles/
